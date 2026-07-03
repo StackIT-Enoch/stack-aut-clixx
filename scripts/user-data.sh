@@ -272,6 +272,7 @@ fi
 # CREATE USERS
 default_users=(
     "mike michael.ojejinmi@stackitsolutions.com --role=contributor"
+    "enoch awsenoch@gmail.com --role=contributor"
     # "chichi chynyerem@yahoo.com --role=contributor"
     # "pete petem801@gmail.com --role=contributor"
     # "boss enocholuwa8@gmail.com --role=contributor"
@@ -284,7 +285,7 @@ for user in "${default_users[@]}"; do
         echo "[$(date '+%H:%M:%S')] User ${user_login} already exists, skipping user creation"
     else
         echo "[$(date '+%H:%M:%S')] Creating user ${user_login}"
-        wp user create "${user_login}" "${user_email}" --role=contributor --user_pass="Welcome1!" --send-email --allow-root
+        wp user create "${user_login}" "${user_email}" --role=contributor --send-email --allow-root
     fi
 done
 
